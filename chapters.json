@@ -1,0 +1,35 @@
+{
+  "title": "Sequential and Parallel Algorithms — Study Guide",
+  "chapters": [
+    {
+      "id": "chapter-01",
+      "title": "Cost models and invariants",
+      "path": "notes/chapter-01.md"
+    },
+    {
+      "id": "chapter-02",
+      "title": "Searching and ordered structures",
+      "path": "notes/chapter-02.md"
+    },
+    {
+      "id": "chapter-03",
+      "title": "Sorting and partitioning",
+      "path": "notes/chapter-03.md"
+    },
+    {
+      "id": "chapter-04",
+      "title": "Graph frontiers and priorities",
+      "path": "notes/chapter-04.md"
+    },
+    {
+      "id": "chapter-05",
+      "title": "Prefix operations and parallel allocation",
+      "path": "notes/chapter-05.md"
+    },
+    {
+      "id": "edition-history",
+      "title": "Edition history and further study",
+      "path": "notes/edition-history.md"
+    }
+  ]
+}
