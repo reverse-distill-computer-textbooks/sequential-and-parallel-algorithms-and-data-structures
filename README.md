@@ -1,24 +1,15 @@
-# Sequential and Parallel Algorithms and Data Structures — Sanders, Mehlhorn, Dietzfelbinger and Dementiev (2019)
+# Sequential and Parallel Algorithms and Data Structures
 
-Independent, original study guide for upper-level computer science students. This is a **starter companion**, not a complete chapter-by-chapter replacement for the source book.
+[Read the searchable study guide](https://reverse-distill-computer-textbooks.github.io/sequential-and-parallel-algorithms-and-data-structures/). The guide follows the 14 numbered chapters of *Sequential and Parallel Algorithms and Data Structures: The Basic Toolbox* by Peter Sanders, Kurt Mehlhorn, Martin Dietzfelbinger and Roman Dementiev (Springer, 2019).
 
-## Read online
+These are independent notes with original worked examples and review questions. The [authors’ detailed table of contents](https://people.mpi-inf.mpg.de/~mehlhorn/ftp/NewToolbox/Contents.pdf), [chapter resources and appendices](https://people.mpi-inf.mpg.de/~mehlhorn/ToolboxNew.html), and [publisher’s record](https://link.springer.com/book/10.1007/978-3-030-25209-0) provide the official source. No textbook code, prose, or illustrations are reproduced.
 
-https://reverse-distill-computer-textbooks.github.io/sequential-and-parallel-algorithms-and-data-structures/ (requires GitHub Pages to be enabled).
+The [Python and Rust labs](labs/README.md) include correctness references, a shortest-path checker, a minimum-spanning-forest check against exhaustive search on a small graph, and a chunked prefix scan. Run from the repository root:
 
-Open Settings → Pages → Deploy from a branch → main / (root) → Save. If Pages is already enabled, no change is required. To run locally: `python3 -m http.server 8000` and visit http://localhost:8000. The reader uses CDN-hosted Markdown rendering, sanitization and syntax highlighting; internet access is needed for these libraries. Search matches words across all chapter text; chapter links are shareable.
+```sh
+python3 -m unittest discover -s tests -v
+cargo test --locked --manifest-path labs/rust/Cargo.toml
+python3 labs/check_parity.py
+```
 
-## Study approach
-
-Read the concept, why/when and tradeoffs; run the original examples; answer the exam question before reading its solution. Python examples use Python 3.10+; C++ examples are snippets for C++17 or CUDA where indicated, not standalone executables. Examples have not been executed as part of this commit. Check the official reference for the book's chapter sequence and fuller coverage.
-
-- [Cost models and invariants](notes/chapter-01.md)
-- [Searching and ordered structures](notes/chapter-02.md)
-- [Sorting and partitioning](notes/chapter-03.md)
-- [Graph frontiers and priorities](notes/chapter-04.md)
-- [Prefix operations and parallel allocation](notes/chapter-05.md)
-- [Edition history and further study](notes/edition-history.md)
-
-## Reference
-
-[Official book or author page](https://link.springer.com/book/10.1007/978-3-030-25209-0). The guide uses its own instructional organization, examples and wording. No book text or illustrations are reproduced. Existing repository license retained.
+All five original topic modules and the edition-history note remain under `notes/`, with their original bookmarks. To run the reader locally, use `python3 -m http.server 8000` and open [localhost:8000](http://localhost:8000/). The reader shares one manifest for index and sidebar, and uses pinned libraries for rendered Markdown, sanitization, and syntax highlighting.

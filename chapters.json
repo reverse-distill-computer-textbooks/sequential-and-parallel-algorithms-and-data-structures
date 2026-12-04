@@ -1,6 +1,141 @@
 {
-  "title": "Sequential and Parallel Algorithms — Study Guide",
-  "chapters": [
+  "parts": [
+    {
+      "title": "Foundations",
+      "sections": [
+        {
+          "chapters": [
+            {
+              "id": "ch-01",
+              "number": 1,
+              "title": "Integer arithmetic and multiplication",
+              "path": "chapters/ch-01.md",
+              "source": "https://people.mpi-inf.mpg.de/~mehlhorn/ftp/NewToolbox/amuse.pdf"
+            },
+            {
+              "id": "ch-02",
+              "number": 2,
+              "title": "Models, invariants and cost",
+              "path": "chapters/ch-02.md",
+              "source": "https://people.mpi-inf.mpg.de/~mehlhorn/ftp/NewToolbox/introduction.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Data structures",
+      "sections": [
+        {
+          "chapters": [
+            {
+              "id": "ch-03",
+              "number": 3,
+              "title": "Arrays, linked lists and queues",
+              "path": "chapters/ch-03.md",
+              "source": "https://people.mpi-inf.mpg.de/~mehlhorn/ftp/NewToolbox/sequence.pdf"
+            },
+            {
+              "id": "ch-04",
+              "number": 4,
+              "title": "Hash tables and associative arrays",
+              "path": "chapters/ch-04.md",
+              "source": "https://people.mpi-inf.mpg.de/~mehlhorn/ftp/NewToolbox/hash.pdf"
+            },
+            {
+              "id": "ch-05",
+              "number": 5,
+              "title": "Sorting and selection",
+              "path": "chapters/ch-05.md",
+              "source": "https://people.mpi-inf.mpg.de/~mehlhorn/ftp/NewToolbox/sort.pdf"
+            },
+            {
+              "id": "ch-06",
+              "number": 6,
+              "title": "Priority queues",
+              "path": "chapters/ch-06.md",
+              "source": "https://people.mpi-inf.mpg.de/~mehlhorn/ftp/NewToolbox/PriorityQueues.pdf"
+            },
+            {
+              "id": "ch-07",
+              "number": 7,
+              "title": "Sorted sequences and search trees",
+              "path": "chapters/ch-07.md",
+              "source": "https://people.mpi-inf.mpg.de/~mehlhorn/ftp/NewToolbox/search.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Graph algorithms",
+      "sections": [
+        {
+          "chapters": [
+            {
+              "id": "ch-08",
+              "number": 8,
+              "title": "Representing graphs",
+              "path": "chapters/ch-08.md",
+              "source": "https://people.mpi-inf.mpg.de/~mehlhorn/ftp/NewToolbox/grepresent.pdf"
+            },
+            {
+              "id": "ch-09",
+              "number": 9,
+              "title": "Graph traversal",
+              "path": "chapters/ch-09.md",
+              "source": "https://people.mpi-inf.mpg.de/~mehlhorn/ftp/NewToolbox/gtraverse.pdf"
+            },
+            {
+              "id": "ch-10",
+              "number": 10,
+              "title": "Shortest paths",
+              "path": "chapters/ch-10.md",
+              "source": "https://people.mpi-inf.mpg.de/~mehlhorn/ftp/NewToolbox/spath.pdf"
+            },
+            {
+              "id": "ch-11",
+              "number": 11,
+              "title": "Minimum spanning trees",
+              "path": "chapters/ch-11.md",
+              "source": "https://people.mpi-inf.mpg.de/~mehlhorn/ftp/NewToolbox/mst.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Optimization and parallel systems",
+      "sections": [
+        {
+          "chapters": [
+            {
+              "id": "ch-12",
+              "number": 12,
+              "title": "Generic optimization strategies",
+              "path": "chapters/ch-12.md",
+              "source": "https://people.mpi-inf.mpg.de/~mehlhorn/ftp/NewToolbox/optimization.pdf"
+            },
+            {
+              "id": "ch-13",
+              "number": 13,
+              "title": "Collective communication and computation",
+              "path": "chapters/ch-13.md",
+              "source": "https://people.mpi-inf.mpg.de/~mehlhorn/ftp/NewToolbox/collective.pdf"
+            },
+            {
+              "id": "ch-14",
+              "number": 14,
+              "title": "Load balancing",
+              "path": "chapters/ch-14.md",
+              "source": "https://people.mpi-inf.mpg.de/~mehlhorn/ftp/NewToolbox/lb.pdf"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "modules": [
     {
       "id": "chapter-01",
       "title": "Cost models and invariants",
